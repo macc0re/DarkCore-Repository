@@ -1,7 +1,7 @@
 {
   "name": "DarkCore",
   "description": "DarkSword-focused experimental tweaks, tools and customization.",
-  "icon": "icon.jpg",
+  "icon": "icon.png",
   "categorized": true,
   "accent": "#E8E8E8",
   "defaultRowAccent": "#777777",
@@ -16,7 +16,7 @@
       "category": "Testing",
       "hasprefs": false,
       "disabled": true,
-      "icon": "icon.jpg",
+      "icon": "icon.png",
       "accent": "#A855F7"
     }
   ]
