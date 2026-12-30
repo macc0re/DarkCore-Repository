@@ -1,7 +1,7 @@
 {
   "name": "DarkCore",
-  "description": "Experimental package catalog for DarkSword research and compatible iOS customizations.",
-  "icon": "icon.png",
+  "description": "DarkSword-focused experimental tweaks, tools and customization.",
+  "icon": "icon.jpg",
   "categorized": true,
   "accent": "#E8E8E8",
   "defaultRowAccent": "#777777",
@@ -11,11 +11,13 @@
       "bundleid": "com.macc0re.darkcore.repository-test",
       "author": "Mac.Core",
       "version": "0.1.0",
-      "description": "A metadata-only package used to verify repository loading in PureKFD.",
-      "long_description": "This is a catalog integration test. It is intentionally non-installable and does not contain an exploit, system modification, payload, or executable tweak. Its purpose is to verify that PureKFD can load the repository, display package metadata, and open the package details page.",
+      "description": "DarkCore catalog and package presentation test.",
+      "long_description": "Welcome to DarkCore, an experimental package repository within the PureDKS ecosystem. This initial entry verifies package metadata, artwork and depiction rendering in PureKFD. It is a presentation-only test package: it does not contain an executable payload, exploit implementation or system modification. Future releases will list supported devices, iOS versions, dependencies and installation notes clearly.",
       "category": "Testing",
       "hasprefs": false,
-      "disabled": true
+      "disabled": true,
+      "icon": "icon.jpg",
+      "accent": "#A855F7"
     }
   ]
 }
